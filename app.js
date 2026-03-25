@@ -1,2 +1,2 @@
 "console.log('App started');" 
-console.log("Login feature added");
+console.log("Login feature");
